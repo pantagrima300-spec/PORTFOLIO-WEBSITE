@@ -1,7 +1,7 @@
 /** Experience, achievements and leadership — all items from the CV. */
 export interface Entry {
   id: string;
-  kind: "Internship" | "Achievement" | "Leadership" | "Platform";
+  kind: "Internship" | "Achievement" | "Leadership" | "Platform" | "Open Source";
   title: string;
   org: string;
   when?: string;
@@ -62,11 +62,11 @@ export const experience: Entry[] = [
     ],
   },
   {
-    id: "gemini",
-    kind: "Achievement",
-    title: "Google Gemini Student Ambassador — Round 2",
-    org: "Google",
-    summary: "Shortlisted for Round 2 of the programme.",
-    details: ["Shortlisted for Round 2 of the Google Gemini Student Ambassador programme."],
+    id: "swoc",
+    kind: "Open Source",
+    title: "Open Source Contributor — SWOC Season 7",
+    org: "Social Winter of Code (SWOC)",
+    summary: "Contributor in Season 7 of Social Winter of Code.",
+    details: ["Open source contributor in Social Winter of Code (SWOC) Season 7."],
   },
 ];
