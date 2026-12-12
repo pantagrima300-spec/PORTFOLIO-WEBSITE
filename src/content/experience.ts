@@ -15,12 +15,12 @@ export const experience: Entry[] = [
     kind: "Internship",
     title: "AI-Assisted Full-Stack Developer Intern",
     org: "TBI-GEU · Summer Internship Programme 2026",
-    when: "June 2026 – Present",
+    when: "June 2026 – August 2026",
     summary: "Full-stack work across frontend and backend, with FastAPI and Supabase.",
     details: [
-      "Working on full-stack development tasks across frontend and backend components.",
-      "Contributing to backend development using FastAPI.",
-      "Working with Supabase integration and backend API workflows.",
+      "Worked on full-stack development tasks across frontend and backend components.",
+      "Contributed to backend development using FastAPI.",
+      "Worked with Supabase integration and backend API workflows.",
     ],
   },
   {
@@ -45,10 +45,10 @@ export const experience: Entry[] = [
   {
     id: "hack",
     kind: "Achievement",
-    title: "3× Hackathon Finalist",
+    title: "2× Hackathon Finalist",
     org: "Hackathons",
-    summary: "Reached the finals of three hackathons.",
-    details: ["Reached the finals in three hackathons."],
+    summary: "Reached the finals of two hackathons.",
+    details: ["Reached the finals in two hackathons."],
   },
   {
     id: "ieee",

@@ -39,7 +39,7 @@ export const about = {
   ],
   facts: [
     { k: "Studying", v: "B.Tech CSE, Graphic Era University" },
-    { k: "Currently", v: "AI-Assisted Full-Stack Developer Intern, TBI-GEU SIP 2026" },
+    { k: "Internship", v: "AI-Assisted Full-Stack Developer Intern, TBI-GEU SIP 2026" },
     { k: "Based in", v: "Dehradun, India" },
   ],
 };
