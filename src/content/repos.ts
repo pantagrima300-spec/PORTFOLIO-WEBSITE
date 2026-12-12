@@ -21,13 +21,6 @@ export const repos: Repo[] = [
     lang: "Python · TypeScript",
   },
   {
-    name: "nexusops-ai",
-    url: "https://github.com/pantagrima300-spec/nexusops-ai",
-    desc: "Multi-agent enterprise governance concept submitted across three contest tracks, with an accessibility-first control console.",
-    lang: "HTML · Python",
-    demo: "https://nexusops-ai-omega.vercel.app",
-  },
-  {
     name: "golf-platform-",
     url: "https://github.com/pantagrima300-spec/golf-platform-",
     desc: "Next.js web application deployed on Vercel.",
