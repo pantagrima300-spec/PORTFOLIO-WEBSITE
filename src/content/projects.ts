@@ -127,9 +127,6 @@ export const projects: Project[] = [
       { label: "Supabase", detail: "Database layer" },
     ],
     screenshots: [],
-    repo: {
-      url: "https://github.com/pantagrima300-spec/AgriSathi-AI",
-      note: "Related public repository: an earlier AI-assistant version of Agri Saathi.",
-    },
+    // repo: add the exact repository URL for the TBI-GEU SIP version here when confirmed.
   },
 ];
