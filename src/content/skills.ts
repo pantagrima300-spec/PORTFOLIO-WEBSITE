@@ -1,7 +1,3 @@
-/**
- * Skills verified from the CV, the projects and the public repositories.
- * Add or remove entries freely; the A–Z wall is generated from this list.
- */
 export type Category = "Languages" | "Frontend" | "Backend & Data" | "Cloud & Tools" | "Foundations";
 
 export const categories: Category[] = ["Languages", "Frontend", "Backend & Data", "Cloud & Tools", "Foundations"];

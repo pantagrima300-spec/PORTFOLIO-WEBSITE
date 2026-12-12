@@ -70,7 +70,6 @@ export default function ProjectModal({ projects, index, onChange }: Props) {
       if (e.key === "ArrowRight") go(1);
       if (e.key === "ArrowLeft") go(-1);
       if (e.key === "Tab") {
-        // keep focus inside the dialog
         const f = scroller.current?.parentElement?.querySelectorAll<HTMLElement>("a[href],button");
         if (!f?.length) return;
         const first = f[0], lastEl = f[f.length - 1];
@@ -101,7 +100,6 @@ export default function ProjectModal({ projects, index, onChange }: Props) {
           exit={{ clipPath: "circle(0% at 50% 80%)" }}
           transition={{ duration: 0.65, ease: [0.76, 0, 0.24, 1] }}
         >
-          {/* top bar */}
           <div className="absolute inset-x-0 top-0 z-10 flex items-center justify-between bg-gradient-to-b from-ink to-transparent px-5 py-4 md:px-10">
             <p className="text-xs uppercase tracking-[0.25em] text-lilac">
               Case study {p.index} / {String(projects.length).padStart(2, "0")}

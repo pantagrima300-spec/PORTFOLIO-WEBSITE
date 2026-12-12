@@ -1,7 +1,3 @@
-/**
- * Single source of truth for personal details. Edit here; the whole site updates.
- * Everything below is taken from Agrima's CV (Agrima_Pant_CV.docx).
- */
 const base = import.meta.env.BASE_URL;
 
 export const profile = {

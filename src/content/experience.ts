@@ -1,4 +1,3 @@
-/** Experience, achievements and leadership — all items from the CV. */
 export interface Entry {
   id: string;
   kind: "Internship" | "Achievement" | "Leadership" | "Platform" | "Open Source";

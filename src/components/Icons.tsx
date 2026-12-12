@@ -1,6 +1,5 @@
 import type { SVGProps } from "react";
 
-// Brand glyphs are inline because lucide-react no longer ships brand icons.
 export function GithubIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>

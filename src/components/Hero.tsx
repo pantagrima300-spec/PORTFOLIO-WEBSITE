@@ -16,7 +16,6 @@ export default function Hero({ onPreviewCv }: { onPreviewCv: () => void }) {
 
   return (
     <section id="home" ref={ref} className="grain relative overflow-hidden bg-cream pt-20">
-      {/* colour field behind the portrait */}
       <div aria-hidden className="absolute -right-[12vw] top-[8vh] h-[60vw] w-[60vw] max-h-[780px] max-w-[780px] rounded-full bg-lilac/70" />
       <div aria-hidden className="absolute bottom-[10vh] left-[44vw] hidden h-[13vw] w-[13vw] max-h-[200px] max-w-[200px] rounded-full bg-terra/90 lg:block" />
 
@@ -25,7 +24,6 @@ export default function Hero({ onPreviewCv }: { onPreviewCv: () => void }) {
           Portfolio · {new Date().getFullYear()} · {profile.location}
         </p>
 
-        {/* first name sits behind the portrait */}
         <motion.h1
           style={{ x: nameX1 }}
           className={`${nameClass} relative z-0 text-plum lg:absolute lg:left-8 lg:top-[7%]`}
@@ -34,7 +32,6 @@ export default function Hero({ onPreviewCv }: { onPreviewCv: () => void }) {
           <span className="sr-only"> {profile.lastName}</span>
         </motion.h1>
 
-        {/* portrait: arch frame, offset plate and parallax */}
         <motion.div
           style={{ y: photoY }}
           className="relative z-10 mx-auto -mt-[4vw] w-[62vw] max-w-[340px] lg:absolute lg:left-[76%] lg:top-[2%] lg:mt-0 lg:w-auto lg:max-w-none lg:-translate-x-1/2"
@@ -50,7 +47,6 @@ export default function Hero({ onPreviewCv }: { onPreviewCv: () => void }) {
           />
         </motion.div>
 
-        {/* surname overlaps the portrait */}
         <motion.span
           aria-hidden
           style={{ x: nameX2 }}

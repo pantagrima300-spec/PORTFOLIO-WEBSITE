@@ -3,7 +3,6 @@ import { Download, ExternalLink, X } from "lucide-react";
 import { useEffect, useRef } from "react";
 import { profile } from "../content/profile";
 
-/** In-page CV viewer. Falls back to an open-in-new-tab link for browsers that can't embed PDFs (some mobile ones). */
 export default function CvPreview({ open, onClose }: { open: boolean; onClose: () => void }) {
   const closeRef = useRef<HTMLButtonElement>(null);
 

@@ -58,7 +58,6 @@ export default function Projects() {
           ))}
         </ul>
 
-        {/* More repositories */}
         <div className="mt-28">
           <Reveal>
             <div className="mb-8 flex items-end justify-between gap-4">

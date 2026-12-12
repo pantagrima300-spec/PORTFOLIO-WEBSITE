@@ -11,7 +11,6 @@ export default function Education() {
         </Reveal>
 
         <div className="relative grid gap-10 md:grid-cols-[auto_1fr] md:gap-16">
-          {/* timeline rail */}
           <div className="relative hidden md:block" aria-hidden>
             <div className="absolute left-1/2 top-3 h-full w-px -translate-x-1/2 bg-gradient-to-b from-terra to-transparent" />
             <div className="relative mt-3 h-4 w-4 rounded-full bg-terra ring-8 ring-terra/20" />

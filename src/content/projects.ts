@@ -1,8 +1,3 @@
-/**
- * Featured projects. Every claim here comes from Agrima's CV or the public
- * GitHub repositories. To add a screenshot, drop the image in /public/projects
- * and add its path to `screenshots` — the gallery appears automatically.
- */
 export type ProjectId = "kindle" | "evac" | "agri";
 
 export interface Project {
@@ -18,7 +13,6 @@ export interface Project {
   does: string;
   contribution: string[];
   features: string[];
-  /** Simple left-to-right workflow shown as a diagram. */
   workflow: { label: string; detail: string }[];
   screenshots: { src: string; alt: string }[];
   repo?: { url: string; note?: string };
@@ -127,6 +121,5 @@ export const projects: Project[] = [
       { label: "Supabase", detail: "Database layer" },
     ],
     screenshots: [],
-    // repo: add the exact repository URL for the TBI-GEU SIP version here when confirmed.
   },
 ];

@@ -1,6 +1,5 @@
 import type { ProjectId } from "../content/projects";
 
-/** Generated cover art per project (used until real screenshots are added). */
 export default function Cover({ id, className }: { id: ProjectId; className?: string }) {
   return (
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" className={className} role="img" aria-label={`${id} project cover art`}>

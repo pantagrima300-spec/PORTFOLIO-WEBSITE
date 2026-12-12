@@ -4,7 +4,6 @@ import Reveal from "./Reveal";
 
 const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
-/** A–Z wall: every letter is a cell; letters with skills light up, and a category filter dims the rest. */
 export default function Skills() {
   const [cat, setCat] = useState<Category | "All">("All");
 

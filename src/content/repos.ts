@@ -1,4 +1,3 @@
-/** More public repositories (github.com/pantagrima300-spec). Descriptions follow each repo's own README/description. */
 export interface Repo {
   name: string;
   url: string;

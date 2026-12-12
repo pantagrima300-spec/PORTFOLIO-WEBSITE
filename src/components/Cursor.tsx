@@ -1,10 +1,6 @@
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { useEffect, useState } from "react";
 
-/**
- * Subtle desktop cursor: a small dot plus a trailing ring that grows and shows a
- * label over any element carrying data-cursor="Label". Disabled on touch devices.
- */
 export default function Cursor() {
   const [enabled, setEnabled] = useState(false);
   const [label, setLabel] = useState<string | null>(null);

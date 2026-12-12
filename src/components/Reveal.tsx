@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
 
-/** Fade-and-rise on first scroll into view. Honors reduced-motion via MotionConfig in App. */
 export default function Reveal({
   children,
   delay = 0,

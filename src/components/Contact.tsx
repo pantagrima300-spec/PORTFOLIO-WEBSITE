@@ -62,7 +62,6 @@ export default function Contact({ onPreviewCv }: { onPreviewCv: () => void }) {
           </Reveal>
         </div>
 
-        {/* footer */}
         <footer className="mt-28 border-t border-cream/15 pt-8">
           <p aria-hidden className="font-display select-none text-[17vw] font-semibold uppercase leading-[0.8] tracking-[-0.04em] text-cream/[0.07]">
             Agrima Pant
