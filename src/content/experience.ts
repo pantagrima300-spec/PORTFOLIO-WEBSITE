@@ -55,10 +55,10 @@ export const experience: Entry[] = [
     kind: "Leadership",
     title: "IEEE Student Branch Member",
     org: "Graphic Era University",
-    summary: "Actively participating in technical contributions.",
+    summary: "Active member of the society, contributing technically to its work.",
     details: [
       "Member of the IEEE Student Branch.",
-      "Actively participating in technical contributions within the IEEE Student Branch.",
+      "Take an active part in the society's technical work, contributing my development skills to its activities.",
     ],
   },
   {
