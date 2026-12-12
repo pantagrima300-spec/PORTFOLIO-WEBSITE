@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Palette sampled from the portrait: lavender shirt, terracotta railing,
+   warm walls, black trousers and the cobalt lanyard. */
+@theme {
+  --color-cream: #f3eae0;
+  --color-sand: #e8dccd;
+  --color-ink: #1e1620;
+  --color-plum: #3d2b4b;
+  --color-mauve: #b59dc4;
+  --color-lilac: #dccfe6;
+  --color-terra: #b2432b;
+  --color-cobalt: #2342b8;
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--color-terra); color: var(--color-cream); }
+
+.font-display { font-variation-settings: "opsz" 144, "SOFT" 30; }
+
+/* paper grain */
+.grain::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+:focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 3px; border-radius: 4px; }
+.dark-surface :focus-visible { outline-color: var(--color-lilac); }
+
+@media (pointer: fine) { .has-cursor, .has-cursor a, .has-cursor button { cursor: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
